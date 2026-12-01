@@ -37,3 +37,18 @@ Install PyTorch, torchvision, NumPy, pandas, Matplotlib, scikit-learn and Jupyte
 ## Limitations
 
 Results are historical single runs. Several architecture changes are combined in the improved model, so individual effects cannot be isolated. Repeated test evaluation prevents treating it as a strictly single-use final holdout.
+
+## Recorded results visualization
+
+![Recorded experiment comparison](figures/recorded_results.svg)
+
+## Dataset configuration and validation checks
+
+Set `PROJECT_DATA_DIR` to the directory containing the input data; `data/` is the standard location (legacy paths remain supported where applicable). Run from the repository root.
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+```
+
+Tests validate notebook syntax and selected numerical/model behavior without full dataset training.
